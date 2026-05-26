@@ -1,0 +1,26 @@
+[
+    {
+        "id": "a8b5d656-3830-4a5f-bc9a-46a97ad695dd",
+        "title": "Learn React Hooks",
+        "priority": "High",
+        "completed": false
+    },
+    {
+        "id": "dd746f2b-448b-46ed-ab0d-30aec7a1997f",
+        "title": "Build FastAPI Backend",
+        "priority": "Medium",
+        "completed": true
+    },
+    {
+        "id": "d418cf55-ab3f-477d-8130-dc108d0a8591",
+        "title": "Design Dashboard UI",
+        "priority": "Low",
+        "completed": false
+    },
+    {
+        "id": "acd7898c-7a06-4961-ab7f-e253b9af4764",
+        "title": "Practice SQL Queries",
+        "priority": "High",
+        "completed": true
+    }
+]
